@@ -1,0 +1,11 @@
+node_modules
+.DS_Store
+
+apps/web/.next
+apps/web/node_modules
+
+apps/api/dist
+apps/api/node_modules
+apps/api/.env
+apps/api/.env.local
+apps/api/.env.*
